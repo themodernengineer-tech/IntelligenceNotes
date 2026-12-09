@@ -88,7 +88,7 @@ Academic paper reviews, research findings, personal observations, and critical a
 
 | ID | Technical Publication | PDF | Status |
 |---|---|---|---|
-| TN-001 | [Understanding the LLM Inference Lifecycle: From Tokenization to Prefill and Decode](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/) | [📄 Read PDF](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/TN-001-LLM-Inference-Lifecycle.pdf) | 🟢 Published |
+| TN-001 | [Understanding the LLM Inference Lifecycle: From Tokenization to Prefill and Decode] | [📄 Read PDF](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/TN-001-LLM-Inference-Lifecycle(1).pdf) | 🟢 Published |
 
 ### Research Paper Library
 
