@@ -77,7 +77,18 @@ These results are based on hypothetical configurations and mathematical calculat
 
 ## Full Publication
 
-PDF publication pending upload.
+<div align="center">
+
+[![Read Publication](https://img.shields.io/badge/Read_Publication-PDF-22D3EE?style=for-the-badge&logo=readthedocs&logoColor=black)](TN-001-LLM-Inference-Lifecycle.pdf)
+[![Download PDF](https://img.shields.io/badge/Download-PDF-404040?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/themodernengineer-tech/IntelligenceNotes/main/Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/TN-001-LLM-Inference-Lifecycle.pdf)
+
+**TN-001 — Understanding the LLM Inference Lifecycle**
+
+Independent Technical Note · December 2026 · Version 1.0
+
+Kartik Saroop — The Modern Engineer
+
+</div>
 
 ---
 
