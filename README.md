@@ -9,7 +9,9 @@
 
 Micro-research studies, literature reviews, emerging AI concepts, and independent technical analysis.
 
-[The Modern Engineer](https://github.com/themodernengineer-tech) · *Building the systems beneath intelligence.*
+**Kartik Saroop** · [The Modern Engineer](https://github.com/themodernengineer-tech)
+
+*Building the systems beneath intelligence.*
 
 </div>
 
@@ -58,7 +60,7 @@ Focused research questions, literature-based investigations, mathematical analys
 <br/><br/>
 Technical mechanisms, mathematical concepts, engineering trade-offs, and emerging AI technologies.
 <br/><br/>
-<code>Technical-Notes</code>
+<a href="./Technical-Notes/"><strong><code>Technical-Notes</code> ↗</strong></a>
 </td>
 <td width="33%" align="center" valign="top">
 <img src="https://cdn.simpleicons.org/googlescholar/22D3EE" width="55" alt="Research Paper Library"/>
@@ -84,9 +86,9 @@ Academic paper reviews, research findings, personal observations, and critical a
 
 ### Technical Notes
 
-| ID | Technical Publication | Status |
-|---|---|---|
-| TN-001 | Understanding the LLM Inference Lifecycle: From Tokenization to Prefill and Decode | 🟡 In Preparation |
+| ID | Technical Publication | PDF | Status |
+|---|---|---|---|
+| TN-001 | [Understanding the LLM Inference Lifecycle: From Tokenization to Prefill and Decode](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/) | [📄 Read PDF](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/TN-001-LLM-Inference-Lifecycle.pdf) | 🟢 Published |
 
 ### Research Paper Library
 
@@ -149,7 +151,9 @@ Technical feedback and constructive research discussions are welcome.
 
 <div align="center">
 
-### The Modern Engineer
+### Kartik Saroop
+
+**The Modern Engineer**
 
 *Building the systems beneath intelligence.*
 
