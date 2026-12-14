@@ -83,12 +83,14 @@ Academic paper reviews, research findings, personal observations, and critical a
 | ID | Research Study | Status |
 |---|---|---|
 | RS-001 | How KV-Cache Memory Scales with Context Length and Batch Size in LLM Inference | 🟡 In Progress |
+| RS-004 | Structured Tool Calling in AI Agents: What Does Schema Validation Actually Guarantee? | 🟡 In Progress |
 
 ### Technical Notes
 
 | ID | Technical Publication | PDF | Status |
 |---|---|---|---|
 | TN-001 | [Understanding the LLM Inference Lifecycle: From Tokenization to Prefill and Decode] | [📄 Read PDF](Technical-Notes/01-Efficient-AI-Computing/TN-001-LLM-Inference-Lifecycle/TN-001-LLM-Inference-Lifecycle.pdf) | 🟢 Published |
+| TN-002 | [Understanding Structured Tool Calling in AI Agents] | [📄 Read PDF](Technical-Notes/02-AI-Agents-Workflows/TN-002-Understanding-Structured-Tool-Calling/TN-002-Understanding-Structured-Tool-Calling.pdf) | 🟢 Published |
 
 ### Research Paper Library
 
@@ -97,6 +99,7 @@ Academic paper reviews, research findings, personal observations, and critical a
 | RP-001 | [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 🟡 In Review |
 | RP-002 | [PagedAttention](https://arxiv.org/abs/2309.06180) | 🟡 Reading |
 | RP-003 | [Grouped-Query Attention](https://arxiv.org/abs/2305.13245) | ⚪ Planned |
+| RP-008 | [ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629) | ⚪ Planned |
 
 ---
 
